@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ขอใบเสนอราคา | GenniNova WebLab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Ambient Background -->
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">GenniNova WebLab</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">หน้าแรก</a></li>
+                    <li><a href="services.html">บริการ</a></li>
+                    <li><a href="portfolio.html">ผลงาน</a></li>
+                    <li><a href="about.html">เกี่ยวกับเรา</a></li>
+                    <li><a href="contact.html">ติดต่อเรา</a></li>
+                    <li><a href="quote.html" class="active">ขอใบเสนอราคา</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header (Compact) -->
+    <section class="page-header compact">
+        <div class="container">
+            <h1>เริ่มต้นโปรเจกต์ของคุณ</h1>
+            <p>ให้เราช่วยสร้างสรรค์ไอเดียของคุณให้เป็นจริง</p>
+        </div>
+    </section>
+
+    <!-- Quote Section: Split Layout -->
+    <section class="quote-section" style="padding: 40px 0;">
+        <div class="container">
+            <div class="quote-wrapper glass">
+
+                <!-- Left Column: Context & Info -->
+                <div class="quote-info">
+                    <h2>พร้อมที่จะก้าวกระโดดหรือยัง?</h2>
+                    <p>กรอกข้อมูลโปรเจกต์ของคุณด้านขวา เพื่อให้เราทำใบเสนอราคาที่เหมาะสมที่สุดสำหรับคุณ</p>
+
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="fas fa-rocket"></i>
+                            <div>
+                                <h4>Modern Technology</h4>
+                                <p>ใช้เทคโนโลยีล่าสุด (React, Next.js) เพื่อประสิทธิภาพสูงสุด</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-paint-brush"></i>
+                            <div>
+                                <h4>Premium Design</h4>
+                                <p>ดีไซน์สวยงาม ทันสมัย เน้น UX/UI ระดับสากล</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Standard Quality</h4>
+                                <p>เขียนโค้ดสะอาด รองรับ SEO และดูแลหลังการขาย</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Form -->
+                <div class="quote-form-content">
+                    <form name="quote" method="POST" data-netlify="true" id="quoteForm">
+
+                        <!-- 1. Service Selection (Cards) -->
+                        <div class="form-step">
+                            <label class="step-label">1. คุณสนใจบริการด้านไหน?</label>
+                            <input type="hidden" name="service" id="serviceInput" required>
+                            <div class="service-selection-grid">
+                                <div class="service-option" data-value="Corporate Website">
+                                    <i class="fas fa-building"></i>
+                                    <span>เว็บไซต์องค์กร</span>
+                                </div>
+                                <div class="service-option" data-value="Web Application">
+                                    <i class="fas fa-code"></i>
+                                    <span>Web App</span>
+                                </div>
+                                <div class="service-option" data-value="E-Commerce">
+                                    <i class="fas fa-shopping-cart"></i>
+                                    <span>ร้านค้าออนไลน์</span>
+                                </div>
+                                <div class="service-option" data-value="Landing Page">
+                                    <i class="fas fa-rocket"></i>
+                                    <span>Landing Page</span>
+                                </div>
+                                <div class="service-option" data-value="UI/UX Design">
+                                    <i class="fas fa-pencil-ruler"></i>
+                                    <span>UI/UX Design</span>
+                                </div>
+                                <div class="service-option" data-value="Maintenance">
+                                    <i class="fas fa-tools"></i>
+                                    <span>ดูแลรักษา</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2. Budget (Chips) -->
+                        <div class="form-step">
+                            <label class="step-label">2. งบประมาณโดยประมาณ</label>
+                            <input type="hidden" name="budget" id="budgetInput">
+                            <div class="chip-group">
+                                <div class="chip-option" data-value="<20k">&lt; 20,000 THB</div>
+                                <div class="chip-option" data-value="20k-50k">20k - 50k THB</div>
+                                <div class="chip-option" data-value="50k-100k">50k - 100k THB</div>
+                                <div class="chip-option" data-value="100k+">100,000+ THB</div>
+                            </div>
+                        </div>
+
+                        <!-- 3. Timeline (Chips) -->
+                        <div class="form-step">
+                            <label class="step-label">3. ระยะเวลาที่คาดหวัง</label>
+                            <input type="hidden" name="timeline" id="timelineInput">
+                            <div class="chip-group">
+                                <div class="chip-option" data-value="Urgent">ด่วนมาก (1 สัปดาห์)</div>
+                                <div class="chip-option" data-value="1 Month">ภายใน 1 เดือน</div>
+                                <div class="chip-option" data-value="Flexible">ยืดหยุ่นได้</div>
+                            </div>
+                        </div>
+
+                        <!-- 4. Contact Info -->
+                        <div class="form-step">
+                            <label class="step-label">4. ข้อมูลติดต่อ</label>
+                            <div class="input-group">
+                                <input type="text" name="name" placeholder="ชื่อของคุณ" required>
+                            </div>
+                            <div class="input-group">
+                                <input type="email" name="email" placeholder="อีเมล" required>
+                            </div>
+                            <div class="input-group">
+                                <input type="text" name="business" placeholder="ชื่อบริษัท (ถ้ามี)">
+                            </div>
+                            <div class="input-group">
+                                <textarea name="details" rows="3" placeholder="รายละเอียดเพิ่มเติม..."></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            ส่งคำขอใบเสนอราคา <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <div class="logo">GenniNova WebLab</div>
+                    <p>เปลี่ยนไอเดียให้กลายเป็นความจริงบนโลกดิจิทัล</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>ติดต่อ</h4>
+                    <p>อีเมล: contact@genninova.weblab</p>
+                    <p>ที่ตั้ง: กรุงเทพมหานคร, ประเทศไทย</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 GenniNova WebLab. สงวนลิขสิทธิ์</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

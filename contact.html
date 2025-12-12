@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | GenniNova WebLab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">GenniNova WebLab</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">หน้าแรก</a></li>
+                    <li><a href="services.html">บริการ</a></li>
+                    <li><a href="portfolio.html">ผลงาน</a></li>
+                    <li><a href="about.html">เกี่ยวกับเรา</a></li>
+                    <li><a href="contact.html" class="active">ติดต่อเรา</a></li>
+                    <li><a href="quote.html" class="btn">ขอใบเสนอราคา</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>ติดต่อเรา</h1>
+            <p>เราพร้อมรับฟังทุกข้อสงสัย ร่วมพูดคุยเพื่อเริ่มโปรเจกต์ของคุณ</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Form -->
+                <div class="contact-form-container glass">
+                    <h2>ส่งข้อความถึงเรา</h2>
+                    <form name="contact" method="POST" data-netlify="true">
+                        <div class="form-group">
+                            <label for="name">ชื่อ</label>
+                            <input type="text" id="name" name="name" required placeholder="ชื่อของคุณ">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">อีเมล</label>
+                            <input type="email" id="email" name="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">ข้อความ</label>
+                            <textarea id="message" name="message" rows="5" required
+                                placeholder="พิมพ์ข้อความที่ต้องการติดต่อ..."></textarea>
+                        </div>
+                        <button type="submit" class="btn">ส่งข้อความ</button>
+                    </form>
+                </div>
+
+                <!-- Info & Map -->
+                <div class="contact-info">
+                    <div class="info-card glass">
+                        <i class="fas fa-envelope"></i>
+                        <h3>อีเมล</h3>
+                        <p>contact@genninova.weblab</p>
+                    </div>
+                    <div class="info-card glass">
+                        <i class="fas fa-phone"></i>
+                        <h3>เบอร์โทรศัพท์</h3>
+                        <p>+66 2 123 4567</p>
+                    </div>
+                    <div class="info-card glass">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>ที่อยู่</h3>
+                        <p>123 Web Dev Lane, รัชดาภิเษก,<br>กรุงเทพฯ 10400</p>
+                    </div>
+
+                    <div class="map-embed glass">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.617462615438!2d100.50176531483036!3d13.756330890343765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e2992455555555%3A0x0!2zMTPCsDQ1JzIyLjgiTiAxMDDCsDMwJzE1LjYiRQ!5e0!3m2!1sen!2sth!4v1626945829621!5m2!1sen!2sth"
+                            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <div class="logo">GenniNova WebLab</div>
+                    <p>เปลี่ยนไอเดียให้กลายเป็นความจริงบนโลกดิจิทัล</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>ติดต่อ</h4>
+                    <p>อีเมล: contact@genninova.weblab</p>
+                    <p>ที่ตั้ง: กรุงเทพมหานคร, ประเทศไทย</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 GenniNova WebLab. สงวนลิขสิทธิ์</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

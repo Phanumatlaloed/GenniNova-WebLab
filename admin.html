@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | GenniNova WebLab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .login-container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .login-box {
+            max-width: 400px;
+            width: 100%;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .login-box h2 {
+            margin-bottom: 30px;
+        }
+
+        .login-footer {
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="login-container">
+        <div class="login-box glass">
+            <h2>เข้าสู่ระบบผู้ดูแล</h2>
+            <form>
+                <div class="form-group">
+                    <label>ชื่อผู้ใช้งาน</label>
+                    <input type="text" placeholder="admin" required>
+                </div>
+                <div class="form-group">
+                    <label>รหัสผ่าน</label>
+                    <input type="password" placeholder="••••••" required>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">เข้าสู่ระบบ</button>
+            </form>
+            <p style="margin-top: 20px; font-size: 0.9rem; color: var(--text-secondary);">
+                <i class="fas fa-lock"></i> พื้นที่สำหรับเจ้าหน้าที่เท่านั้น
+            </p>
+            <div style="margin-top: 20px;">
+                <a href="index.html" style="color: var(--accent-primary); text-decoration: none;">&larr;
+                    กลับหน้าหลัก</a>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
