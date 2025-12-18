@@ -97,3 +97,42 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 });
+
+// Netlify AJAX Form Submission
+// Netlify AJAX Form Submission with Event Delegation and Localhost Support
+document.addEventListener('submit', (event) => {
+    const form = event.target;
+
+    // Check if the submitted form is one of our target forms
+    if (form.id === 'quoteForm' || form.id === 'contactForm') {
+        event.preventDefault();
+
+        const formData = new FormData(form);
+
+        // Detect if running on localhost
+        const isLocalhost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+
+        if (isLocalhost) {
+            console.log('Localhost detected: Mocking submission for', form.id);
+            // Simulate network delay
+            setTimeout(() => {
+                alert('Success! (Localhost mode: Data would be sent to Netlify in production)');
+                window.location.href = "/success.html";
+            }, 500);
+            return;
+        }
+
+        fetch("/", {
+            method: "POST",
+            headers: { "Content-Type": "application/x-www-form-urlencoded" },
+            body: new URLSearchParams(formData).toString(),
+        })
+            .then(() => {
+                window.location.href = "/success.html";
+            })
+            .catch((error) => {
+                console.error('Form submission error:', error);
+                alert("ขออภัย! มีบางอย่างผิดพลาดในการส่งข้อมูล กรุณาลองใหม่อีกครั้ง");
+            });
+    }
+});
